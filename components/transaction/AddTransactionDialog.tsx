@@ -60,7 +60,7 @@ export default function AddTransactionDialog({ addTransaction }: Props) {
   return (
     <Dialog>
 
-      <DialogTrigger asChild>
+      <DialogTrigger>
         <Button>Add Transaction</Button>
       </DialogTrigger>
 
